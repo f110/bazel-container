@@ -1,5 +1,5 @@
-BAZELISK_VERSION = "v1.30.0"
-BAZELISK_CHECKSUM = "a248ae2b2b62b5baebb748f6fba7203bff1a27e5d01b55399a8406744cb539e8"
+BAZELISK_VERSION = "v1.31.0"
+BAZELISK_CHECKSUM = "37c6c243a5a0d2cb6a16a74012c108c47ae9eb5c0455251881e66e7f393a4ce1"
 BAZELISK_URL = "https://github.com/bazelbuild/bazelisk/releases/download/%s/bazelisk-linux-amd64" % BAZELISK_VERSION
 
 def _bazelisk_binary_impl(ctx):
