@@ -188,7 +188,7 @@
   "moduleExtensions": {
     "//:bazelisk.bzl%bazelisk_extension": {
       "general": {
-        "bzlTransitiveDigest": "nTlyIfoAulberTASq3/VL7h0mE8SmMo53FO4uqP6zNs=",
+        "bzlTransitiveDigest": "Do4y17d4VRrB7aMdEYsncUZcxu5nSfzbL32Jqsig5Uk=",
         "usagesDigest": "32Z4qVmkepMgOzn+b64d1FIpcUFxLu/5VLrqUFqWxNc=",
         "recordedInputs": [],
         "generatedRepoSpecs": {
