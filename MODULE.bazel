@@ -18,6 +18,7 @@ apt.install(
         "tzdata",
         "netbase",
         "libc6",
+        "libc-bin",
         "libssl3t64",
         "coreutils",
         "debianutils",
