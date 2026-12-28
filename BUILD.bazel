@@ -43,6 +43,7 @@ pkg_tar(
         "@trixie//tzdata/amd64",
         "@trixie//netbase/amd64",
         "@trixie//libc6/amd64",
+        "@trixie//libc-bin/amd64",
         "@trixie//libssl3t64/amd64",
         "@trixie//coreutils/amd64",
         "@trixie//debianutils/amd64",
